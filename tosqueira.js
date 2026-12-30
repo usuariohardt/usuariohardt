@@ -183,7 +183,7 @@
   /* ================= botões que não deviam existir ================= */
   $('seguir').onclick = function () {
     var p = progresso(1500, function () {
-      var redes = [['codigo', 'GitHub', 'https://github.com/usuariohardt'], ['xis', 'X', 'https://x.com/usuariohardt'], ['camera', 'Instagram', 'https://www.instagram.com/usuariohardt'], ['linkedin', 'LinkedIn', 'https://www.linkedin.com/in/daniel-hardt-lima-49669521/']];
+      var redes = [['codigo', 'GitHub', 'https://github.com/usuariohardt'], ['xis', 'X', 'https://x.com/userhardt'], ['camera', 'Instagram', 'https://www.instagram.com/userhardt'], ['linkedin', 'LinkedIn', 'https://www.linkedin.com/in/daniel-hardt-lima-49669521/']];
       var ul = el('ul');
       redes.forEach(function (r) { ul.append(el('li', {}, img('ic-' + r[0] + '.gif', 16, 16), ' ', el('a', { href: r[2], target: '_blank', rel: 'noopener', textContent: r[1] + ' do usuariohardt' }))); });
       abrir({ titulo: 'Seguir usuariohardt', icone: 'aviso', corpo: ['Este botão é de 1999 e não conversa com rede social nenhuma. Os de verdade estão aqui:', ul], botoes: [['Fechar']] });
